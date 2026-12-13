@@ -16,7 +16,7 @@ description: Web制作の前に、Kage（MCP）・Minimal Gallery・React Bits�
 | Minimal Gallery | 方向性が近い実在サイトの事例（レイアウト・余白・タイポ） |
 | React Bits | アニメーション／インタラクション部品 |
 | prompt motion | モーション・3D表現のプロンプト |
-| Vibe Prompt | サイト全体の雰囲気を作るデザインプロンプト |
+| VibePrompt | UIデザインのプロンプトと Tailwind CSS スニペット |
 
 ## 手順
 

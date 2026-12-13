@@ -42,10 +42,12 @@ URLは変わることがある。開けない場合は、サイト名で WebSear
   2. 無料で閲覧できる範囲だけを使う。有料部分を回避して取得しようとしないこと。
 - 代替: 開けない場合は WebSearch で「prompt motion AI motion graphics prompt library」を検索する。それでも見つからなければ「未調査」とメモに書く。
 
-## 5. Vibe Prompt
-- URL: 未設定（ユーザーにURLを確認して、ここに追記すること）
-- 中身: Webサイト全体の雰囲気・デザインを作るためのプロンプト集と思われる。
+## 5. VibePrompt（UI Prompt Library & Tailwind CSS Snippets）
+- URL: https://share.google/gzKFGgTlNDHl6UlVD （ユーザーから共有された Google の共有リンク。開くと本来のサイトに転送される）
+  - 転送先のURLが分かったら、このファイルのURLをそちらに書き換えてよい。
+- 中身: UIデザイン用のプロンプト集と、Tailwind CSS のコードスニペット集。
 - 調べ方:
-  1. URLが未設定なら、WebSearch で「Vibe Prompt website design prompt」を検索し、それらしいサイトが見つかればユーザーに「このサイトで合っているか」を確認する。
-  2. 案件の雰囲気キーワードに近いプロンプトを1〜3件選ぶ。
-- 代替: 見つからない場合は、Anthropic の frontend aesthetics の指針（汎用的なデフォルトを避ける、意図のあるフォント・配色を選ぶ）を参考に、自分で雰囲気プロンプトを書き、メモに「Vibe Prompt未調査」と明記する。
+  1. 上記リンクを開き、案件の雰囲気キーワードやページ種別（ヒーロー、料金表、問い合わせフォーム等）に近いプロンプトを1〜3件選ぶ。
+  2. Tailwind スニペットは、プロジェクトが Tailwind を使っていればそのまま参考にし、使っていなければ同じ見た目を通常のCSSに書き換えて使う（Tailwindを新たに導入するのはユーザーが望んだ場合だけ）。
+  3. 無料で閲覧できる範囲だけを使う。
+- 代替: 開けない場合は WebSearch で「VibePrompt UI Prompt Library Tailwind CSS Snippets」を検索する。それでも見つからなければ、Anthropic の frontend aesthetics の指針（汎用的なデフォルトを避ける、意図のあるフォント・配色を選ぶ）を参考に、自分で雰囲気プロンプトを書き、メモに「Vibe Prompt未調査」と明記する。
